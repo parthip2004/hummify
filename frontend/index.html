@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hummify - Humming Based Music Recognition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Hummify</h1>
+    <p class="subtitle">Identify songs by humming</p>
+
+    <section class="controls">
+      <button id="recordBtn">🎤 Record</button>
+      <button id="stopBtn" disabled>⏹ Stop</button>
+      <button id="findBtn" disabled>🔍 Find Song</button>
+    </section>
+
+    <p id="status" class="status">Status: Idle</p>
+
+    <section class="playback-card">
+      <h2>Your Recording</h2>
+      <audio id="playback" controls></audio>
+    </section>
+
+    <section class="result-card">
+      <h2>Top Matches</h2>
+      <ul id="results"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
